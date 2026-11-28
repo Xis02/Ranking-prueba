@@ -7,4 +7,4 @@ build/
 *.tsbuildinfo
 /frontend/dist/
 .env
-.env.local  
+.env.local
